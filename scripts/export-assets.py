@@ -9,6 +9,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 
+import utils.transport
+import utils.session
 FIELDS = (
     "asset_id",
     "asset_type",
